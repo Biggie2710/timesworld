@@ -1,0 +1,111 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background-color: white;
+}
+
+.login-form-container {
+  padding: 2rem;
+}
+
+
+.login-form {
+  padding: 3.5rem;
+  border-radius: 10px;
+}
+
+.create-account-link {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.create-account-link:hover {
+  text-decoration: underline;
+}
+
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.social-btn {
+  border-radius: 50% !important;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #212529 !important;
+}
+
+.sign-in-btn {
+  border-radius: 0 !important;
+  font-weight: 500;
+}
+
+.divider-text {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #6c757d;
+  margin: 15px 0;
+}
+
+.divider-text span {
+  padding: 0 15px;
+}
+
+.divider-text::before,
+.divider-text::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid #dee2e6;
+}
+
+.login-illustration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.no-border-radius {
+  border-radius: 0 !important;
+  border: 2px solid #212529 !important;
+}
+
+.custom-checkbox input[type="checkbox"] {
+  border-radius: 0 !important;
+  -webkit-appearance: none;
+  appearance: none;
+  border: 2px solid #212529;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+  margin-right: 10px;  
+}
+
+.custom-checkbox label {
+  display: inline-block;
+  margin-top:7px;
+}
+
+/* Responsive styles */
+@media (max-width: 767.98px) {
+  .login-form-container {
+    padding: 1rem;
+  }
+  
+  .login-form {
+    padding: 1.5rem;
+  }
+  
+  .login-form h2,
+  .login-form p {
+    text-align: center;
+  }
+}
