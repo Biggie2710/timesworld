@@ -5,7 +5,7 @@ export const fetchCountries = createAsyncThunk(
   'countries/fetchCountries',
   async (_, { rejectWithValue }) => {
     try {
-      const response = await axios.get('https://restcountries.com/v2/all?fields=name,region,flag');
+      const response = await axios.get(process.env.REACT_APP_COUNTRIES_API);
       return response.data;
     } catch (error) {
       return rejectWithValue(error.message);
